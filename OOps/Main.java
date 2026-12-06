@@ -3,11 +3,20 @@ public class Main {
         Student s1 = new Student();
         s1.printInfo();
 
-        Teacher t1 = new Teacher("Arpa", 19, 10000);
-        t1.printInfo();
+        // Teacher t1 = new Teacher("Arpa", 19, 10000);
+        // t1.printInfo();
 
-        Teacher t2 = new Teacher();
-        t2.printInfo();
+        // Teacher t3 = new Teacher("Arpa");
+        // t3.printInfo();
+
+        // Teacher t4 = new Teacher("Arpa", 19);
+        // t4.printInfo();
+
+        // Teacher t2 = new Teacher();
+        // t2.printInfo();
+
+        Teacher t = new Teacher();
+        t.printInfo();
     }
 }
 
@@ -37,15 +46,30 @@ class Teacher{
     int age;
     int salary;
 
+    Teacher(){
+        System.out.println("Im in first constructor");
+        this("unknown");
+
+    }
+
+    Teacher(String n){
+        System.out.println("Im in second constructor");
+        this(n, 0);
+    }
+
+    Teacher(String n, int a){
+        System.out.println("Im in third constructor");
+        this(n, a, 0);
+    }
+
     Teacher(String n, int a, int s){
         name = n;
         age = a;
         salary = s;
+        System.out.println("Im in fourth constructor");
     }
 
-    Teacher(){
 
-    }
     public void printInfo(){
         System.out.println("Teacher Information: ");
         System.out.println("Name: "+name);
