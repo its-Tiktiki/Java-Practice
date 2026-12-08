@@ -47,18 +47,18 @@ class Teacher{
     int salary;
 
     Teacher(){
-        System.out.println("Im in first constructor");
+        System.out.println("I'm in first constructor");
         this("unknown");
 
     }
 
     Teacher(String n){
-        System.out.println("Im in second constructor");
+        System.out.println("I'm in second constructor");
         this(n, 0);
     }
 
     Teacher(String n, int a){
-        System.out.println("Im in third constructor");
+        System.out.println("I'm in third constructor");
         this(n, a, 0);
     }
 
@@ -66,7 +66,7 @@ class Teacher{
         name = n;
         age = a;
         salary = s;
-        System.out.println("Im in fourth constructor");
+        System.out.println("I'm in fourth constructor");
     }
 
 
