@@ -28,10 +28,10 @@ public class data_type {
         System.out.println("CHaracter values = " + c + ", " + c1 + ", " + c2);
 
         // boolean values
-        boolean bool = true;
-        boolean bool1 = false;
+        boolean bool1 = true;
+        boolean bool2 = false;
 
-        System.out.println("Boolean values = " + bool +", " + bool1);
+        System.out.println("Boolean values = " + bool1 +", " + bool2);
 
 
         int isa = 10;
