@@ -14,6 +14,6 @@ public class Factorial {
         }
 
         System.out.print("Factorial : "+ fact);
+        sc.close();
     }
-    
 }
