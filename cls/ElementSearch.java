@@ -23,7 +23,5 @@ public class ElementSearch {
         if(!found){
             System.out.println("Target not found!");
         }
-
-
     }
 }
